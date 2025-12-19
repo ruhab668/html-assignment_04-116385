@@ -1,0 +1,58 @@
+.container {
+  margin-top: 90px;
+  padding-left: 15px;
+  padding-right: 15px;
+  background-color: #414852;
+}
+.container:hover{
+    cursor: pointer;
+}
+.card {
+  width: 600px;
+  border-radius: 2px;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  background-color: hsl(215.29deg 11.56% 28.82%);
+  border-radius: 15px;
+  text-align: center;
+}
+
+.heading {
+  color: white;
+  margin: 5px 0px;
+  text-transform: uppercase;
+  font-family: sans-serif;
+}
+.pricing {
+  font-size: 20px;
+  margin-top: 10px;
+  margin-bottom: 0;
+  color: hsl(178.8deg 85.47% 54.12%);
+  font-family: sans-serif;
+}
+.paragraph {
+  color: white;
+}
+.card-content {
+  padding: 15px;
+}
+.card {
+  width: 600px;
+  border-radius: 15px;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  background-color: hsl(215.29deg 11.56% 28.82%);
+  text-align: center;
+}
+.card-button{
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    background-color: whitesmoke;
+    border: 0;
+    border-radius: 5px;
+}
+.card-button:hover{
+    cursor: pointer;
+    transform: scale(1.1);
+    background-color: aquamarine;
+}
